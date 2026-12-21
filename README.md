@@ -1,2 +1,3 @@
-# legendary-octo-umbrella
+# fullstackopen_assignments
+
 fullstackopen assignments
