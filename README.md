@@ -22,7 +22,7 @@ Each part directory contains the solutions for its respective exercises, structu
 
 ## Course Contents & Progress
 
-- [ ] **[Part 0](https://fullstackopen.com/en/part0)** — Fundamentals of Web apps
+- [x] **[Part 0](https://fullstackopen.com/en/part0)** — Fundamentals of Web apps
 - [ ] **[Part 1](https://fullstackopen.com/en/part1)** — Introduction to React
 - [ ] **[Part 2](https://fullstackopen.com/en/part2)** — Communicating with server
 - [ ] **[Part 3](https://fullstackopen.com/en/part3)** — Programming a server with Node.js and Express
